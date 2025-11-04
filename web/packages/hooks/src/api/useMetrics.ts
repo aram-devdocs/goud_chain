@@ -20,5 +20,7 @@ export function useMetrics() {
       }
       return safeJsonParse<MetricsResponse>(response)
     },
+    refetchOnMount: true,
+    staleTime: 10000, // Consider fresh for 10 seconds
   })
 }
