@@ -47,5 +47,7 @@ export function useAuditLogs(
 
       return safeJsonParse<AuditLogsResponse>(response)
     },
+    refetchOnMount: true,
+    staleTime: 5000, // Consider fresh for 5 seconds
   })
 }

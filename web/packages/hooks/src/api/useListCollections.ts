@@ -22,5 +22,7 @@ export function useListCollections() {
 
       return safeJsonParse<ListCollectionsResponse>(response)
     },
+    refetchOnMount: true,
+    staleTime: 10000, // Consider fresh for 10 seconds
   })
 }

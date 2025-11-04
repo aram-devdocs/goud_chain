@@ -9,6 +9,8 @@ const queryClient = new QueryClient({
   defaultOptions: {
     queries: {
       refetchOnWindowFocus: false,
+      refetchOnMount: true,
+      staleTime: 30000, // Data stays fresh for 30 seconds
       retry: 1,
     },
   },
